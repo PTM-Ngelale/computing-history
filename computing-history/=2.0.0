@@ -1,0 +1,16 @@
+Collecting azure-ai-projects
+  Using cached azure_ai_projects-2.2.0-py3-none-any.whl.metadata (56 kB)
+Collecting openai
+  Using cached openai-2.41.0-py3-none-any.whl.metadata (32 kB)
+Collecting isodate>=0.6.1 (from azure-ai-projects)
+  Using cached isodate-0.7.2-py3-none-any.whl.metadata (11 kB)
+Collecting azure-core>=1.37.0 (from azure-ai-projects)
+  Using cached azure_core-1.41.0-py3-none-any.whl.metadata (49 kB)
+Collecting typing-extensions>=4.11 (from azure-ai-projects)
+  Using cached typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting azure-identity>=1.15.0 (from azure-ai-projects)
+  Using cached azure_identity-1.25.3-py3-none-any.whl.metadata (91 kB)
+Collecting azure-storage-blob>=12.15.0 (from azure-ai-projects)
+  Using cached azure_storage_blob-12.30.0-py3-none-any.whl.metadata (26 kB)
+Collecting anyio<5,>=3.5.0 (from openai)
+  Using cached anyio-4.13.0-py3-none-any.whl.metadata (4.5 kB)
